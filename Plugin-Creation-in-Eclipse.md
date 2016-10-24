@@ -2,7 +2,7 @@ These following screenshots were taken with Eclipse Neon on Windows 10.
 
 # 0. Preparation
 
-The project to extand is [Protégé](https://github.com/protegeproject/protege), specifically protege-editor-owl project. It is supposed that it is downloaded, installed, and runs well already.
+The project to create plug-in for is [Protégé](https://github.com/protegeproject/protege), specifically protege-editor-owl project. It is supposed that it is downloaded, installed, and runs well already.
 
 Переключаемся с Overview на Extension Points
 
