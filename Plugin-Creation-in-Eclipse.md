@@ -4,19 +4,21 @@ These following screenshots were taken with Eclipse Neon on Windows 10.
 
 The project to create plug-in for is [Protégé](https://github.com/protegeproject/protege), specifically protege-editor-owl project. It is supposed that it is downloaded, installed, and runs well already.
 
-Переключаемся с Overview на Extension Points
+Find "protege-editor-owl" project in Project explorer tab, expand it and double click on "plugin.xml" item. Overview page would be open. Switch the tab form "Overview" to "Extension Points" and click on “explanation” item in “All Extension Points” list.
 
-Точка расширения “explanation” in “All Extension Points” list
+Скриншот 2016-10-22 18.19.13
 
-Press “Open extension point schema”
+Press “Open extension point schema” and choose “Definition” tab.
 
-Choose “Definition” tab
+Скриншот 2016-10-24 16.01.30
 
-In “Extension Point Elements” section expand “class” item and press on “value” item
+In “Extension Point Elements” section expand “class” item and press on “value” item.
 
 There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer.
 
-In the top menu of Eclipse, select Search > Search (or press Ctrl+H by default) and paste the line in “Search string” field on “Java search” tab. Choose “Type” option in “Search for” list and “Declarations” in “Limit To” list. Click Search. You’ll see Search page with probably only element. Double click on it.
+In the top menu of Eclipse, select Navigate > Open Type (or press Ctrl+Shift+T by default). If class name is in the buffer, first line in "Matching items" list should already be what you do need. Otherwise paste the line into first field under "Enter type name..." label. Than double click on first item in the bottom list.
+
+Скриншот 2016-10-25 12.25.32
 
 Here it is possible to see what is the class we have to extend in order to create an extension.
 
