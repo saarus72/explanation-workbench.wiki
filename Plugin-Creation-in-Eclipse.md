@@ -12,9 +12,7 @@ Press “Open extension point schema” and choose “Definition” tab.
 
 Скриншот 2016-10-24 16.01.30
 
-In “Extension Point Elements” section expand “class” item and press on “value” item.
-
-There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer.
+In “Extension Point Elements” section expand “class” item and press on “value” item. There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer.
 
 In the top menu of Eclipse, select Navigate > Open Type (or press Ctrl+Shift+T by default). If class name is in the buffer, first line in "Matching items" list should already be what you do need. Otherwise paste the line into first field under "Enter type name..." label. Than double click on first item in the bottom list.
 
