@@ -24,7 +24,7 @@ Here it is possible to see the class we have to extend in order to create an ext
 
 # 1. Project creation
 
-In the top menu of Eclipse, select File > New > Project. Choose Plug0in Project in Plug-in Development and click Next.
+In the top menu of Eclipse, select File > New > Project. Choose Plug-in Project in Plug-in Development and click Next.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/5.png)
 
@@ -100,15 +100,19 @@ Open MyExplanationService.java (my-explanation -> src -> (default package) -> My
     public void dispose() throws Exception {
     }
 
+Since “explain” method returns object of ExplanationResult type we have to import the corresponding class.
+
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/17.png)
 
-Since “explain” method returns object of ExplanationResult type we have to import the corresponding class. Add this line to the very beginning of the file (or choose first option to solve the problem in error message pop-up box).
+Add this line to the very beginning of the file (or choose first option to solve the problem in error message pop-up box).
 
     import org.protege.editor.owl.ui.explanation.ExplanationResult;
 
 Same with OWLAxiom class and the following line.
 
     import org.semanticweb.owlapi.model.OWLAxiom;
+
+The very last version of the code should be like on the screenshot below.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/18.png)
 
@@ -128,7 +132,7 @@ In the top menu of Protégé, select Reasoner > Start reasoner. Click on Entitie
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/21.png)
 
-Click on any (?) sign right of concept descriptions (“Description: CeeseyPizza” in our case).
+Click on any ❔ sign right of concept descriptions (“Description: CeeseyPizza” in our case).
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/22.png)
 
