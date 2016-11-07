@@ -105,7 +105,9 @@ Since “explain” method returns object of ExplanationResult type we have to i
 
     import org.protege.editor.owl.ui.explanation.ExplanationResult;
 
-Same with OWLAxiom class and org.semanticweb.owlapi.model.OWLAxiom; line.
+Same with OWLAxiom class and the following line.
+
+    import org.semanticweb.owlapi.model.OWLAxiom;
 
 18.png
 
