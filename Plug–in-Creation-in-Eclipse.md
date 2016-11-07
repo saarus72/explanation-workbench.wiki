@@ -126,7 +126,7 @@ In the top menu of Eclipse, select Run > Run configurations. Right click on OSGi
 
 There should be your project line in Workspace section in the main list of “Bundles” tab. Click Run.
 
-In the Protégé launched, open some ontology (example pizza ontology which could be downloaded from !!!) by specify ontology file location with File – Open command.
+In the Protégé launched, open some ontology (like [pizza ontology](protege.stanford.edu/ontologies/pizza/pizza.owl)) by specify ontology file location with File – Open command.
 
 In the top menu of Protégé, select Reasoner > Start reasoner. Click on Entities tab. Choose some concept; for example, expand owl:Thing, DomainConcept, Food, and Pizza and choose CheesyPizza. 
 
