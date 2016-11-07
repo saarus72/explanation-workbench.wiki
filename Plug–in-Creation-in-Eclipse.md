@@ -6,11 +6,11 @@ The project to create plug-in for is [Protégé](https://github.com/protegeproje
 
 Find "protege-editor-owl" project in Project explorer tab, expand it and double click on "plugin.xml" item so overview page would be open. Switch the tab form "Overview" to "Extension Points" and click on “explanation” item in “All Extension Points” list.
 
-![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.png))
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.png)
 
 Press “Open extension point schema” and choose “Definition” tab.
 
-![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/2.png))
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/2.png)
 
 In “Extension Point Elements” section expand “class” item and press on “value” item. There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer. In the top menu of Eclipse, select Navigate > Open Type (or press Ctrl+Shift+T by default).
 
