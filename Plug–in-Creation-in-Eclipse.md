@@ -6,19 +6,19 @@ The project to create plug-in for is [Protégé](https://github.com/protegeproje
 
 Find "protege-editor-owl" project in Project explorer tab, expand it and double click on "plugin.xml" item so overview page would be open. Switch the tab form "Overview" to "Extension Points" and click on “explanation” item in “All Extension Points” list.
 
-![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.png)
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.png))
 
 Press “Open extension point schema” and choose “Definition” tab.
 
-2.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/2.png))
 
 In “Extension Point Elements” section expand “class” item and press on “value” item. There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer. In the top menu of Eclipse, select Navigate > Open Type (or press Ctrl+Shift+T by default).
 
-3.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/3.png)
 
 If class name is in the buffer, first line in "Matching items" list should already be what you do need. Otherwise paste the line into first field under "Enter type name..." label. Than double click on first item in the bottom list in order to see the class definition.
 
-4.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/4.png)
 
 Here it is possible to see the class we have to extend in order to create an extension.
 
@@ -26,28 +26,29 @@ Here it is possible to see the class we have to extend in order to create an ext
 
 In the top menu of Eclipse, select File > New > Project. Choose Plug0in Project in Plug-in Development and click Next.
 
-5.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/5.png)
 
 Type “my-explanation” in the text field right of “Project name” line. Other settings should be as on the screenshot below already. Click “Next”.
 
-6.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/6.png)
 
 Make sure that all the settings are as on the screenshot below and click “Finish”.
 
-7.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/7.png)
 
 You will see Overview page for your new project. Click on “Extensions” line in “Extension / Extension Point Content” and click “Agree” in “Extension pages hidden” dialog. On Extension tab, click on “Add” button in “All Extensions” section. 
 
-8.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/8.png)
 
 On the “New Extension” window enter “explanation” in the field right of “Extension Point filter” line. Uncheck “Show only extension points from the required plug-ins” checkbox. Choose “org.protege.editor.owl.explanation” item from the list and click “Finish”.
-9.png
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9.png)
 
 Click “Yes” in “New plug-in dependency” dialog.
 
 Now there should be an item in “All Extensions” list on “Extensions” tab. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
 
-10.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/10.png)
 
 # 2. Class Creation
 
@@ -55,29 +56,29 @@ In order to choose the value for “class” property of the extension we have t
 
 Click on “Browse” item right of “Superclass” line and type “explanation” in the top text field in order to find “ExplanationService” class which we have to inherit. If there is no such a class in the list, save the changes to update project dependencies since this class is declared in org.protege.owl project (Ctrl+Shift+S by default). Choose it from the list and click “Ok”.
 
-11.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/11.png)
 
 Make sure that other settings in “New Java Class” window are as on the screenshot below and click “Finish”.
 
-12.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/12.png)
 
 # 3. Adding Dependencies
 
 Since ExplanationService implements ProtegePluginInstance interface from protégé-editor-core project it is necessary to add a dependency to it.
 
-13.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/13.png)
 
 Turn on project settings page back (or double click on plugin.xml above the “my-explanation” position in Project explorer tab). Choose Dependencies tab on the bottom of the page and click “Add” button in “Required Plug-ins” section.
 
-14.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/14.png)
 
 Type “protégé” in the top text field, find org.protege.editor.core.application and click “Ok”.
 
-15.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/15.png)
 
 Return on Extensions tab, choose second “(class)” item under org.protege.editor.owl.explanation in All Extension Points list. In Extension Element Details click Browse on “value” line. Choose “MyExplanationService” and click Ok.
 
-16.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/16.png)
 
 # 4. Class Code
 
@@ -99,7 +100,7 @@ Open MyExplanationService.java (my-explanation -> src -> (default package) -> My
     public void dispose() throws Exception {
     }
 
-17.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/17.png)
 
 Since “explain” method returns object of ExplanationResult type we have to import the corresponding class. Add this line to the very beginning of the file (or choose first option to solve the problem in error message pop-up box).
 
@@ -109,15 +110,15 @@ Same with OWLAxiom class and the following line.
 
     import org.semanticweb.owlapi.model.OWLAxiom;
 
-18.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/18.png)
 
 You have to see your project now in Search page after click on Find references line on Extension Points tab on protégé-editor-owl project settings page.
 
-19.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/19.png)
 
 In the top menu of Eclipse, select Run > Run configurations. Right click on OSGi Framework – New, if you have no existing configuration.
 
-20.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/20.png)
 
 There should be your project line in Workspace section in the main list of “Bundles” tab. Click Run.
 
@@ -125,10 +126,10 @@ In the Protégé launched, open some ontology (example pizza ontology which coul
 
 In the top menu of Protégé, select Reasoner > Start reasoner. Click on Entities tab. Choose some concept; for example, expand owl:Thing, DomainConcept, Food, and Pizza and choose CheesyPizza. 
 
-21.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/21.png)
 
 Click on any (?) sign right of concept descriptions (“Description: CeeseyPizza” in our case).
 
-22.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/22.png)
 
 If there is “My Explanation Service” among combobox items, everything works well.
