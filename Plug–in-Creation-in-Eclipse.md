@@ -6,7 +6,7 @@ The project to create plug-in for is [Protégé](https://github.com/protegeproje
 
 Find "protege-editor-owl" project in Project explorer tab, expand it and double click on "plugin.xml" item so overview page would be open. Switch the tab form "Overview" to "Extension Points" and click on “explanation” item in “All Extension Points” list.
 
-1.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.png)
 
 Press “Open extension point schema” and choose “Definition” tab.
 
