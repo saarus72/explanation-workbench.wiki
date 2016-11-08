@@ -83,6 +83,7 @@ Return on Extensions tab, choose second “(class)” item under org.protege.edi
 # 4. Class Code
 
 Open MyExplanationService.java (my-explanation -> src -> (default package) -> MyExplanationService.java). Press Ctrl and click on “ExplanationService” to see the definition. Create method in MyExplanationService class for every abstract method in ExplanationService class like this.
+
     @Override
     public void initialise() throws Exception {
     }
