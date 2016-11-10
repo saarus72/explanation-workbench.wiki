@@ -44,7 +44,7 @@ On the “New Extension” window enter “explanation” in the field right of 
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9.png)
 
-Click “Yes” in “New plug-in dependency” dialog.
+Click “Yes” in “New plug-in dependency” dialog. CLICK NO ACTUALLY
 
 Now there should be an item in “All Extensions” list on “Extensions” tab. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
 
@@ -68,7 +68,7 @@ Since ExplanationService implements ProtegePluginInstance interface from protég
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/13.png)
 
-Turn on project settings page back (or double click on plugin.xml above the “my-explanation” position in Project explorer tab). Choose Dependencies tab on the bottom of the page and click “Add” button in “Required Plug-ins” section.
+Turn on project settings page back (or double click on plugin.xml above the “my-explanation” position in Project explorer tab). Choose Dependencies tab on the bottom of the page and click “Add” button in “Required Plug-ins” section. IMPORTING PACKAGES ACTUALLY
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/14.png)
 
