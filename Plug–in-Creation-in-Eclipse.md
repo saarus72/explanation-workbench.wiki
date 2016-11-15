@@ -16,7 +16,7 @@ There is class name â€œorg.protege.editor.owl.ui.explanation.ExplanationServiceâ
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/3.png)
 
-If class name is in the buffer, first line in "Matching items" list should already be what you do need. Otherwise paste the line into first field under "Enter type name..." label. Than double click on first item in the bottom list in order to see the class definition.
+Paste the line into first field under "Enter type name..." label. Then double click on first item in "Matching items" list in order to see the class definition.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/4.png)
 
