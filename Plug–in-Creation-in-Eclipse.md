@@ -8,11 +8,11 @@ Find "protege-editor-owl" project in Project explorer tab, expand it and double 
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.png)
 
-Press “Open extension point schema” and choose “Definition” tab.
+Press “Open extension point schema” and choose “Definition” tab. In “Extension Point Elements” section expand “class” item and press on “value” item.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/2.png)
 
-In “Extension Point Elements” section expand “class” item and press on “value” item. There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer. In the top menu of Eclipse, select Navigate > Open Type (or press Ctrl+Shift+T by default).
+There is class name “org.protege.editor.owl.ui.explanation.ExplanationService” in “Attribute Details” section right of “Extends:” line. Copy it to the buffer. In the top menu of Eclipse, select Navigate > Open Type (or press Ctrl+Shift+T by default).
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/3.png)
 
