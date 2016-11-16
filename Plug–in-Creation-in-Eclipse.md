@@ -36,7 +36,7 @@ Make sure that all the settings are as on the screenshot below and click “Fini
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/7.png)
 
-You will see Overview page for your new project. Click on “Extensions” line in “Extension / Extension Point Content” and click “Agree” in “Extension pages hidden” dialog. On Extension tab, click on “Add” button in “All Extensions” section. 
+You will see Overview page for your new project. Click on “Extensions” line in “Extension / Extension Point Content” and click “Yes” in “Extension pages hidden” dialog. On Extension tab, click on “Add” button in “All Extensions” section. 
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/8.png)
 
@@ -44,7 +44,7 @@ On the “New Extension” window enter “explanation” in the field right of 
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9.png)
 
-Click “Yes” in “New plug-in dependency” dialog. CLICK NO ACTUALLY
+Click “Yes” in “New plug-in dependency” dialog. CLICK NO ACTUALLY otherwise add to imported packages
 
 Now there should be an item in “All Extensions” list on “Extensions” tab. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
 
@@ -52,7 +52,7 @@ Now there should be an item in “All Extensions” list on “Extensions” tab
 
 # 2. Class Creation
 
-In order to choose the value for “class” property of the extension we have to create appropriate one first. Expand “my-explanation” item in “Project Explorer” page and right click on “src” item. Choose New > Class and change its name to MyExplanationService in the corresponding field on the “New Java Class” window.
+In order to choose the value for “class” property of the extension we have to create appropriate one first. Expand “my-explanation” item in “Project Explorer” page and right click on “src” item. Choose New > Class and change its name to MyExplanationService in the corresponding field on the “New Java Class” window. Change the package name to some not empty value like "explanation".
 
 Click on “Browse” item right of “Superclass” line and type “explanation” in the top text field in order to find “ExplanationService” class which we have to inherit. If there is no such a class in the list, save the changes to update project dependencies since this class is declared in org.protege.owl project (Ctrl+Shift+S by default). Choose it from the list and click “Ok”.
 
@@ -72,11 +72,11 @@ Turn on project settings page back (or double click on plugin.xml above the “m
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/14.png)
 
-Type “protégé” in the top text field, find org.protege.editor.core.application and click “Ok”.
+Type “protege” in the top text field, find org.protege.editor.core.application and click “Ok”.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/15.png)
 
-Return on Extensions tab, choose second “(class)” item under org.protege.editor.owl.explanation in All Extension Points list. In Extension Element Details click Browse on “value” line. Choose “MyExplanationService” and click Ok.
+Return on Extensions tab, choose second “(class)” item under org.protege.editor.owl.explanation in All Extension Points list. In Extension Element Details click Browse on “value” line. Choose “MyExplanationService” and click Ok. STRL SHIFT S
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/16.png)
 
@@ -112,6 +112,9 @@ Add this line to the very beginning of the file (or choose first option to solve
 Same with OWLAxiom class and the following line.
 
     import org.semanticweb.owlapi.model.OWLAxiom;
+
+ADD DEPENDENCY TO org.semanticweb.owlapi.model
+CTRL SHIFT S
 
 The very last version of the code should be like on the screenshot below.
 
