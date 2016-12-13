@@ -46,15 +46,15 @@ On the “New Extension” window enter “explanation” in the field right of 
 
 Click “No” in “New plug-in dependency” dialog because we need to add it to importing packages instead.
 
-9_1.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9_1.png)
 
 Choose Dependencies tab on the bottom of the page and click “Add” button in “Imported Packages” section.
 
-9_2.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9_2.png)
 
 Type “explanation” in the top text field, find org.protege.editor.owl.ui.explanation and click “Ok”.
 
-9_3.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9_3.png)
 
 Now there should be an item in “All Extensions” list on “Extensions” tab. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
 
@@ -125,11 +125,11 @@ Same with OWLAxiom class and the following line.
 
 Since OWLAxiom is declared org.semanticweb.owlapi.model package we have to add a dependency to it. in Choose Dependencies tab on the bottom of the page again and click “Add” button in “Importing Packages” section.
 
-17_1.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/17_1.png)
 
 Type “semanticweb” in the top text field, find org.semanticweb.owlapi.model and click “Ok”. There should be three packages in Imported Packages section now.
 
-17_2.png
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/17_2.png)
 
 Save the changes (Ctrl+Shift+S by default).
 
