@@ -44,7 +44,17 @@ On the “New Extension” window enter “explanation” in the field right of 
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9.png)
 
-Click “Yes” in “New plug-in dependency” dialog. CLICK NO ACTUALLY otherwise add to imported packages
+Click “No” in “New plug-in dependency” dialog because we need to add it to importing packages instead.
+
+9_1.png
+
+Choose Dependencies tab on the bottom of the page and click “Add” button in “Imported Packages” section.
+
+9_2.png
+
+Type “explanation” in the top text field, find org.protege.editor.owl.ui.explanation and click “Ok”.
+
+9_3.png
 
 Now there should be an item in “All Extensions” list on “Extensions” tab. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
 
@@ -68,21 +78,21 @@ Since ExplanationService implements ProtegePluginInstance interface from protég
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/13.png)
 
-Turn on project settings page back (or double click on plugin.xml above the “my-explanation” position in Project explorer tab). Choose Dependencies tab on the bottom of the page and click “Add” button in “Required Plug-ins” section. IMPORTING PACKAGES ACTUALLY
+Turn on project settings page back (or double click on plugin.xml above the “my-explanation” position in Project explorer tab). Choose Dependencies tab on the bottom of the page and click “Add” button in “Importing Packages” section.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/14.png)
 
-Type “protege” in the top text field, find org.protege.editor.core.application and click “Ok”.
+Type “protege” in the top text field, find org.protege.editor.core.plugin and click “Ok”.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/15.png)
 
-Return on Extensions tab, choose second “(class)” item under org.protege.editor.owl.explanation in All Extension Points list. In Extension Element Details click Browse on “value” line. Choose “MyExplanationService” and click Ok. STRL SHIFT S
+Return on Extensions tab, choose second “(class)” item under org.protege.editor.owl.explanation in All Extension Points list. In Extension Element Details click Browse on “value” line. Choose “MyExplanationService” and click Ok. Save the changes (Ctrl+Shift+S by default).
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/16.png)
 
 # 4. Class Code
 
-Open MyExplanationService.java (my-explanation -> src -> (default package) -> MyExplanationService.java). Press Ctrl and click on “ExplanationService” to see the definition. Create method in MyExplanationService class for every abstract method in ExplanationService class like this.
+Open MyExplanationService.java (my-explanation -> src -> explanation -> MyExplanationService.java). Press Ctrl and click on “ExplanationService” to see the definition. Create method in MyExplanationService class for every abstract method in ExplanationService class like this.
 
     @Override
     public void initialise() throws Exception {
@@ -113,8 +123,15 @@ Same with OWLAxiom class and the following line.
 
     import org.semanticweb.owlapi.model.OWLAxiom;
 
-ADD DEPENDENCY TO org.semanticweb.owlapi.model
-CTRL SHIFT S
+Since OWLAxiom is declared org.semanticweb.owlapi.model package we have to add a dependency to it. in Choose Dependencies tab on the bottom of the page again and click “Add” button in “Importing Packages” section.
+
+17_1.png
+
+Type “semanticweb” in the top text field, find org.semanticweb.owlapi.model and click “Ok”. There should be three packages in Imported Packages section now.
+
+17_2.png
+
+Save the changes (Ctrl+Shift+S by default).
 
 The very last version of the code should be like on the screenshot below.
 
