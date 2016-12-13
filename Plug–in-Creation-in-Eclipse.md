@@ -80,8 +80,6 @@ Since ExplanationService implements ProtegePluginInstance interface from protég
 
 Turn on project settings page back (or double click on plugin.xml above the “my-explanation” position in Project explorer tab). Choose Dependencies tab on the bottom of the page and click “Add” button in “Importing Packages” section.
 
-![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/14.png)
-
 Type “protege” in the top text field, find org.protege.editor.core.plugin and click “Ok”.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/15.png)
