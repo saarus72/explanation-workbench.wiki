@@ -165,7 +165,7 @@ Right click on "my-explanation" project line in Project Explorer section, choose
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.gif)
 
-Expand "my-explanation" project in Project Explorer page and double click "pom.xml" line. Choose pom.xml tab. Copy and replace existing text with the following:
+Expand "my-explanation" project in Project Explorer page and double click "pom.xml" line. Choose pom.xml tab. Copy and replace existing text with the following one:
 
     <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -237,7 +237,7 @@ Expand "my-explanation" project in Project Explorer page and double click "pom.x
     	</build>
     </project>
 
-By that we specified dependencies, connected compiler plugin and mentioned it to include existing "plugin.xml" file from root directory. See official [Maven Guide](http://maven.apache.org/guides/getting-started/index.html#How_do_I_use_external_dependencies) for more information about dependencies and other stuff.
+By that we specified dependencies and connected two plugins to compile application sources and to create an OSGi bundle from the project. See official [Maven Guide](http://maven.apache.org/guides/getting-started/index.html#How_do_I_use_external_dependencies) for more information about dependencies and other stuff.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/23.png)
 	
