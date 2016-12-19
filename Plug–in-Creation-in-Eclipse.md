@@ -156,3 +156,119 @@ Click on any ❔ sign right of concept descriptions (“Description: CeeseyPizza
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/22.png)
 
 If there is “My Explanation Service” among combobox items, everything works well.
+
+# 4. Converting to Maven Project
+
+Because Maven uses its own dependencies list from pom.xml we need to specify it again there. Since our project is Maven project and would be compiled by Maven it is not necessary to have dependencies in "Imported Profects" yet actually. However, without it you would have a lot of Eclispe warnings and errors from its code checking service and would not have tips about function parameters list, for instance.
+
+Right click on "my-explanation" project line in Project Explorer section, choose "Configure" and click "Convert to Maven Project". Click "Finish" in "Create new POM" window.
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/1.gif)
+
+Expand "my-explanation" project in Project Explorer page and double click "pom.xml" line. Choose pom.xml tab. Copy and replace existing text with the following:
+
+    <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    	<modelVersion>4.0.0</modelVersion>
+    	<groupId>my-explanation</groupId>
+    	<artifactId>my-explanation</artifactId>
+    	<version>0.0.1-SNAPSHOT</version>
+    	<packaging>bundle</packaging>
+    	<dependencies>
+    		<dependency>
+    			<groupId>edu.stanford.protege</groupId>
+    			<artifactId>protege-editor-owl</artifactId>
+    			<version>5.1.0-SNAPSHOT</version>
+    			<scope>provided</scope>
+    		</dependency>
+    		<dependency>
+    			<groupId>edu.stanford.protege</groupId>
+    			<artifactId>protege-editor-core</artifactId>
+    			<version>5.1.0-SNAPSHOT</version>
+    			<scope>provided</scope>
+    		</dependency>
+    		<dependency>
+    			<groupId>net.sourceforge.owlapi</groupId>
+    			<artifactId>owlapi-osgidistribution</artifactId>
+    			<version>4.2.6</version>
+    			<scope>provided</scope>
+    		</dependency>
+    	</dependencies>
+    	<build>
+    		<sourceDirectory>src</sourceDirectory>
+    		<resources>
+    			<resource>
+    				<directory>${basedir}</directory>
+    				<includes>
+    					<include>plugin.xml</include>
+    				</includes>
+    				<filtering>true</filtering>
+    			</resource>
+    		</resources>
+    		<plugins>
+    			<plugin>
+    				<artifactId>maven-compiler-plugin</artifactId>
+    				<version>3.5.1</version>
+    				<configuration>
+    					<source>1.8</source>
+    					<target>1.8</target>
+    				</configuration>
+    			</plugin>
+    			<plugin>
+    				<groupId>org.apache.felix</groupId>
+    				<artifactId>maven-bundle-plugin</artifactId>
+    				<extensions>true</extensions>
+    				<configuration>
+    					<manifestLocation>META-INF</manifestLocation>
+    					<instructions>
+    						<Implementation-Title>${project.parent.name}</Implementation-Title>
+    						<Implementation-Vendor>${project.organization.name}</Implementation-Vendor>
+    						<Implementation-Version>${project.version}.${maven.build.timestamp}</Implementation-Version>
+    						<Bundle-SymbolicName>${project.groupId};singleton:=true</Bundle-SymbolicName>
+    						<Export-Package>!*</Export-Package>
+    						<Embed-Dependency>*;scope=!provided;scope=compile|runtime;inline=false</Embed-Dependency>
+    						<Embed-Transitive>true</Embed-Transitive>
+    						<Embed-Directory>target/dependency</Embed-Directory>
+    						<Embed-StripGroup>true</Embed-StripGroup>
+    					</instructions>
+    				</configuration>
+    			</plugin>
+    		</plugins>
+    	</build>
+    </project>
+
+By that we specified dependencies, connected compiler plugin and mentioned it to include existing "plugin.xml" file from root directory. See official [Maven Guide](http://maven.apache.org/guides/getting-started/index.html#How_do_I_use_external_dependencies) for more information about dependencies and other stuff.
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/23.png)
+	
+Save the changes (Ctrl+Shift+S by default). Then right click on "my-explanation" project in "Project Explorer" page, select Maven > Update Project.
+
+After update is completed, right click on "my-explanation" project again and select Run As > Maven install. You should have "BUILD SUCCESS" line on "Console" page like on the following screenshot.
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/24.png)
+
+## 4.1 Missing Compiler Error
+
+If you have error like this
+
+    No compiler is provided in this environment. Perhaps you are running on a JRE rather than a JDK?
+
+do the following: open Window > Preferences, expand "Java" item, choose "Installed JREs" and check your installed JREs.
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/25.png)
+
+If there is no entry like "jdk1.*" like on the screenshot below, click "Add", click "Next" in opened "Add JRE" window, click "Directory..." and choose path to jdk folder should be located somewhere in "Program Files/Java/". Click Finish.
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/26.png)
+
+Then select the jdk line in "Installed JREs" list and probably in Execution Environments if first selection couldn't help. 
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/27.png)
+
+Click OK, then Right-Click on your Project -> Maven -> Update Project.
+
+# 5. Done
+
+Now, as before, you should still see "My Explanation Service" option in combobox on Explanation window of Protégé.
+
+![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/28.png)
