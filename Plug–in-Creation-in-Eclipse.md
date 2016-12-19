@@ -56,7 +56,7 @@ Type “explanation” in the top text field, find org.protege.editor.owl.ui.exp
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/9_3.png)
 
-Now there should be an item in “All Extensions” list on “Extensions” tab. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
+Now there should be an “org.protege.editor.owl.explanation” item in “All Extensions” list on “Extensions” tab. Choose it and type “MyExplanationService” in "ID" field in Extension Details section. Expand it, click on first “(name)” item and change the name to “My Explanation Service” in the field right of “value” line in “Extension Elements Details” section.
 
 ![](https://github.com/saarus72/imagesvalka/blob/master/plugins%20article/10.png)
 
