@@ -159,7 +159,7 @@ If there is “My Explanation Service” among combobox items, everything works 
 
 # 4. Converting to Maven Project
 
-Because Maven uses its own dependencies list from pom.xml we need to specify it again there. Since our project is Maven project and would be compiled by Maven it is not necessary to have dependencies in "Imported Profects" yet actually. However, without it you would have a lot of Eclispe warnings and errors from its code checking service and would not have tips about function parameters list, for instance.
+Because Maven uses its own dependencies list from pom.xml we need to specify it again there. Later Maven would create manifest.mf file by itself based on information from pom.xml file.
 
 Right click on "my-explanation" project line in Project Explorer section, choose "Configure" and click "Convert to Maven Project". Click "Finish" in "Create new POM" window.
 
