@@ -2,7 +2,7 @@ These following screenshots were taken with Eclipse Neon on Windows 10.
 
 # 0. Preparation
 
-The project to create plug-in for is [Protégé](https://github.com/protegeproject/protege), specifically protege-editor-owl project. It is supposed that it is downloaded, installed, [set up](https://github.com/ykazakov/protege/wiki/Setup-in-Eclipse-PDE) and runs well already.
+The project to create plug-in for is [Protégé](https://github.com/protegeproject/protege), specifically protege-editor-owl project. It is supposed that it is downloaded, installed, [set up](https://github.com/protegeproject/protege/wiki/Setup-in-Eclipse-PDE) and runs well already.
 
 Find "protege-editor-owl" project in Project explorer tab, expand it and double click on "plugin.xml" item so overview page would be open. Switch the tab form "Overview" to "Extension Points" and click on “explanation” item in “All Extension Points” list.
 
